@@ -1,0 +1,4 @@
+Vercel is a platform that takes your code from GitHub, builds it, and serves it to millions of users instantl
+
+When you push code, Vercel: detects the framework → runs a build → stores the output → serves it through a global network.
+
